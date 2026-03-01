@@ -2,7 +2,6 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open('piano-cache').then((cache) => {
       return cache.addAll([
-        './',
         './manifest.json',
         './ピアノ数字改良版.html'
       ]);
