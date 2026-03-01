@@ -3,7 +3,7 @@ self.addEventListener('install', (event) => {
     caches.open('piano-cache').then((cache) => {
       return cache.addAll([
         './manifest.json',
-        './ピアノ数字改良版.html'
+        './piano.html'
       ]);
     })
   );
