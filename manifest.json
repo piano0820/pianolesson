@@ -1,0 +1,9 @@
+{
+  "name": "pianolesson",
+  "short_name": "pianolesson",
+  "start_url": "/pianolesson/ピアノ数字改良版.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": []
+}
